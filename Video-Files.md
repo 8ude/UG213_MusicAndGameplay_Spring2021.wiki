@@ -1,3 +1,7 @@
 ### [Lecture 1 -- Syllabus Overview, Intersections Between Play and Music](https://nyu.zoom.us/rec/share/KQMX-5Si0x4MRmr0ttO01RoQ0RzTLQ8pa3vfKiXQNEd52FDpedBnZUYOU8c3WmXM.Eb-ZUGJA9CLWGAIH)
 
 Note that the slides weren't captured by video, but those are available on the Lecture Slides Page of the Wiki
+
+### [Lecture 2 -- Sound Toys and Prototype 1 (Zoom Version)](https://nyu.zoom.us/rec/share/WX_9pDkALQXeZRlDUlZbCjpDgy_ABbMTnsWgBYyPWn0Y0LIFB-i-D2LYABk4sf8U.jX3IJFhGTeinXWEN)
+
+### [Lecture 2 -- Sound Toys and Prototype 1 (OBS Version, forthcoming)]()
