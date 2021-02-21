@@ -5,3 +5,6 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Lecture 2 -- Sound Toys and Prototype 1 (Zoom Version)](https://nyu.zoom.us/rec/share/WX_9pDkALQXeZRlDUlZbCjpDgy_ABbMTnsWgBYyPWn0Y0LIFB-i-D2LYABk4sf8U.jX3IJFhGTeinXWEN)
 
 ### [Lecture 2 -- Sound Toys and Prototype 1 (OBS Version, forthcoming)]()
+
+### [Lecture 3 - Sound Toy 1 Critiques and Introducing Sound Toy 2](https://nyu.zoom.us/rec/share/8-yxh0RRScC0uiEtxVcLD8IpSEs0vrVgjeRmpCV9NsPe33p3f1k1ttrdEF3cNzIM.fdkwfj-Ujkx097is
+)
