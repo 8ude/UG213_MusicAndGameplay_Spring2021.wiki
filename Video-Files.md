@@ -7,3 +7,5 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Lecture 2 -- Sound Toys and Prototype 1 (OBS Version, forthcoming)]()
 
 ### [Lecture 3 - Sound Toy 1 Critiques and Introducing Sound Toy 2](https://nyu.zoom.us/rec/share/8-yxh0RRScC0uiEtxVcLD8IpSEs0vrVgjeRmpCV9NsPe33p3f1k1ttrdEF3cNzIM.fdkwfj-Ujkx097is)
+
+### [Lecture 4 - Synthesis and Music (Zoom Version)](https://nyu.zoom.us/rec/share/bEB8Hn26Wxy4hS4uwf15LTZqvqRzouQh7r9Fozf09SI24zBXDuH3lEYqa7ktO7oi.Awpe1mYxd9Ojj26m)
