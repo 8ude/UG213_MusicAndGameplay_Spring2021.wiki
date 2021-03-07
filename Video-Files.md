@@ -11,3 +11,6 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Lecture 4 - Synthesis and Music (Zoom Version)](https://nyu.zoom.us/rec/share/bEB8Hn26Wxy4hS4uwf15LTZqvqRzouQh7r9Fozf09SI24zBXDuH3lEYqa7ktO7oi.Awpe1mYxd9Ojj26m)
 
 ### [Lecture 5 - Rhythm Games 1 (Zoom Version)](https://nyu.zoom.us/rec/share/dOYBR-2QcJf0w-tLvgScM_7s5XoajayHYziWiEICiXfter7PbYL9jVHOv5sJxmHZ.DmhLRfa0wtncmn53)
+
+### [Intro to Wwise Supplement - Original](https://drive.google.com/file/d/1SHUSfQ_lohI43cNPexuNy0EMBf6Jhr6u/view?usp=sharing)
+### [Intro Wwise Supplement - Audio Corrected](https://drive.google.com/file/d/1K1A6lvsScnsPNMS-BZWKcTzn37KNztVI/view?usp=sharing)
