@@ -15,6 +15,8 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Intro to Wwise Supplement - Original](https://drive.google.com/file/d/1SHUSfQ_lohI43cNPexuNy0EMBf6Jhr6u/view?usp=sharing)
 ### [Intro Wwise Supplement - Audio Corrected](https://drive.google.com/file/d/1K1A6lvsScnsPNMS-BZWKcTzn37KNztVI/view?usp=sharing)
 
-### [Lecture 5 - Rhythm Games 2](https://nyu.zoom.us/rec/share/PbWFfk8s3egcMWwLTBFXT2QqFu9ElwyNYmkL9Yqo6M9Mk18cIUOmpwsfZu-PoNPL.vaH8pLZnvIL8v3WF)
+### [Lecture 6 - Rhythm Games 2](https://nyu.zoom.us/rec/share/PbWFfk8s3egcMWwLTBFXT2QqFu9ElwyNYmkL9Yqo6M9Mk18cIUOmpwsfZu-PoNPL.vaH8pLZnvIL8v3WF)
 
 ### [MIDI Beatmaps](https://drive.google.com/file/d/12gOmrvQH_SrpFh64UEG4NSnGfQgzQS_e/view?usp=sharing)
+
+### [Lecture 7 - Synesthetic Games 1](https://nyu.zoom.us/rec/share/B6Lq-HAIY_abJjWuRlJ12QJnhakrPX5mdNHrh6Xhq2P4Bwu0BOX_tkBRzOu8C0e8.1um6ylsARl4vJESE)
