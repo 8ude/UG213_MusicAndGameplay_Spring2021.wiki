@@ -20,3 +20,7 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [MIDI Beatmaps](https://drive.google.com/file/d/12gOmrvQH_SrpFh64UEG4NSnGfQgzQS_e/view?usp=sharing)
 
 ### [Lecture 7 - Synesthetic Games 1](https://nyu.zoom.us/rec/share/B6Lq-HAIY_abJjWuRlJ12QJnhakrPX5mdNHrh6Xhq2P4Bwu0BOX_tkBRzOu8C0e8.1um6ylsARl4vJESE)
+
+### [Lecture 8 - Synesthetic Games 2 and Audio-Responsive Animations via Wwise](https://nyu.zoom.us/rec/share/bzkStHXLuk0TPp2L4wCSByA3yMcB5xb3Un_4eaGCdzh_DQ-84z6VicwSGxtyVHYY.JvYHJKHrlfyg_k44)
+
+### [Audio Responsive Animations 2 - RTPC's and Mixer Routing](https://nyu.zoom.us/rec/share/yNn31wjPsCD-9Aa4lszWKTNYdwvlLgKnEOk8ZCITWmop1xXvsUffcCIGhXQgvrFa.nmwQEk-3WcluhuSW)
