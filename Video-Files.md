@@ -22,3 +22,7 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Lecture 8 - Synesthetic Games 2 and Audio-Responsive Animations via Wwise](https://nyu.zoom.us/rec/share/bzkStHXLuk0TPp2L4wCSByA3yMcB5xb3Un_4eaGCdzh_DQ-84z6VicwSGxtyVHYY.JvYHJKHrlfyg_k44)
 
 ### [Audio Responsive Animations 2 - RTPC's and Mixer Routing](https://nyu.zoom.us/rec/share/yNn31wjPsCD-9Aa4lszWKTNYdwvlLgKnEOk8ZCITWmop1xXvsUffcCIGhXQgvrFa.nmwQEk-3WcluhuSW)
+
+### [Midterm Reviews](https://nyu.zoom.us/rec/share/Y2UqSHF92H0w_DcfNE7PNwKF87XH6IUKCL9YOL5Ghqy1bj1deIICEe9HFWd1hWtC.j-YLZAS_afaH6TxV)
+
+### [Block Dog and Tour overview -- Musicify Assignment](https://drive.google.com/file/d/1G_Y_nNv-chHF0XCyKfbW8NlBOyzoY8AF/view?usp=sharing)
