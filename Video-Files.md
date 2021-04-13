@@ -26,3 +26,5 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Midterm Reviews](https://nyu.zoom.us/rec/share/Y2UqSHF92H0w_DcfNE7PNwKF87XH6IUKCL9YOL5Ghqy1bj1deIICEe9HFWd1hWtC.j-YLZAS_afaH6TxV)
 
 ### [Block Dog and Tour overview -- Musicify Assignment](https://drive.google.com/file/d/1G_Y_nNv-chHF0XCyKfbW8NlBOyzoY8AF/view?usp=sharing)
+
+### [Lecture 9 - Motion Controls and XR](https://nyu.zoom.us/rec/share/6_GqWGfvngzSBz82yiIwr-pDMNlWCua66tzgFOegw2VGgR4boOIFhjxWle2HnlXa.nO4DftqOk4RoqlP8)
