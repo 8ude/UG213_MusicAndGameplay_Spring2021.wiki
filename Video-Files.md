@@ -28,3 +28,6 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Block Dog and Tour overview -- Musicify Assignment](https://drive.google.com/file/d/1G_Y_nNv-chHF0XCyKfbW8NlBOyzoY8AF/view?usp=sharing)
 
 ### [Lecture 9 - Motion Controls and XR](https://nyu.zoom.us/rec/share/6_GqWGfvngzSBz82yiIwr-pDMNlWCua66tzgFOegw2VGgR4boOIFhjxWle2HnlXa.nO4DftqOk4RoqlP8)
+
+### [Guest Lecture - Ryan, Brian, and Rick from Harmonix](https://nyu.zoom.us/rec/share/6PpKcpg8iA_6iznPj9fFfQwpfGcErOLMvb0Bms6Iq2UIPwifHS081iP1B1o2GWvb.FVJU1xyhr_7gTlIR
+)
