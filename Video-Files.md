@@ -30,3 +30,6 @@ Note that the slides weren't captured by video, but those are available on the L
 ### [Lecture 9 - Motion Controls and XR](https://nyu.zoom.us/rec/share/6_GqWGfvngzSBz82yiIwr-pDMNlWCua66tzgFOegw2VGgR4boOIFhjxWle2HnlXa.nO4DftqOk4RoqlP8)
 
 ### [Guest Lecture - Ryan, Brian, and Rick from Harmonix](https://nyu.zoom.us/rec/share/6PpKcpg8iA_6iznPj9fFfQwpfGcErOLMvb0Bms6Iq2UIPwifHS081iP1B1o2GWvb.FVJU1xyhr_7gTlIR)
+
+### [Final Presentations] (https://us02web.zoom.us/rec/share/av1buOyN2xZvnKgZRFce4W1pG7rXvRw10dfzICNfyI5FnTj5Ex_lxs5h6hv5gebu.c2KfkecIxnL2kv07)
+## [Link to Passcode for Final Presentations - NYU Sign in Required] (https://docs.google.com/document/d/16mOBNLwWKB9TGenrPhjP55YrFPCjtk72j-bODybsEOc/edit?usp=sharing)
